@@ -24,13 +24,16 @@ body {
   background: #f4f0eb;
   color: var(--text);
   padding: 0 0 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 /* Wrapper centers content on desktop, full width on mobile */
 .cover, .section {
+  width: 100%;
   max-width: 680px;
-  margin-left: auto;
-  margin-right: auto;
+  box-sizing: border-box;
 }
 
 /* ---- COVER ---- */
